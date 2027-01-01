@@ -1,0 +1,1 @@
+var e=document.documentElement,t=document.querySelectorAll(`[data-view]`),n=n=>{e.dataset.widok=n,t.forEach(e=>e.setAttribute(`aria-pressed`,String(e.dataset.view===n)))};n(e.dataset.widok===`manekin`?`manekin`:`koszulka`),t.forEach(e=>e.addEventListener(`click`,()=>{n(e.dataset.view);try{sessionStorage.setItem(`widok`,e.dataset.view)}catch{}}));

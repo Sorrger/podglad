@@ -1,0 +1,1 @@
+var e=document.querySelector(`.lista`),t=[...e?.querySelectorAll(`[name^=nr_], .zapis button`)??[]];e?.addEventListener(`keydown`,e=>{e.key===`Enter`&&e.target instanceof HTMLInputElement&&(e.preventDefault(),t[t.indexOf(e.target)+1]?.focus())});var n=()=>{let e=location.hash&&document.querySelector(`details${location.hash}`);e&&(e.open=!0)};addEventListener(`hashchange`,n),n();

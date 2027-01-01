@@ -1,0 +1,1 @@
+document.querySelectorAll(`[data-razem]`).forEach(e=>{let t=e.closest(`form`),n=[...t?.querySelectorAll(`.siatka input`)??[]],r=e.dataset.razem,i=()=>{let t=n.reduce((e,t)=>e+(Number(t.value)||0),0);e.textContent=t||r?`Razem ${t} szt.${r?` z ${r}`:``}`:``};t?.addEventListener(`input`,i),i()});

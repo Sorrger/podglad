@@ -1,0 +1,1 @@
+document.querySelector(`[data-tabela]`)?.addEventListener(`click`,()=>{document.querySelector(`#wymiary`).open=!0});

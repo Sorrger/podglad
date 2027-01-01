@@ -1,0 +1,1 @@
+var e=new IntersectionObserver(t=>t.forEach(t=>{t.isIntersecting&&(t.target.dataset.on=``,e.unobserve(t.target))}),{rootMargin:`0px 0px -12% 0px`});document.querySelectorAll(`[data-drips]`).forEach(t=>e.observe(t));

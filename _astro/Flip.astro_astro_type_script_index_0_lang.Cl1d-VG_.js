@@ -1,0 +1,1 @@
+document.querySelectorAll(`.flip`).forEach(e=>{let t=e.querySelector(`picture img`),n=()=>{t.naturalWidth>1&&(e.dataset.back=``)};t?.complete&&n(),t?.addEventListener(`load`,n)});

@@ -1,0 +1,1 @@
+var e=[...document.querySelectorAll(`[data-procent]`)],t=document.querySelector(`[data-suma]`),n=()=>{let n=e.reduce((e,t)=>e+(Number(t.value)||0),0);t.textContent=n?`Razem ${n}%${n===100?``:`, musi być 100%`}`:``};e.forEach(e=>e.addEventListener(`input`,n)),n();

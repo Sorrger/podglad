@@ -1,0 +1,1 @@
+var e=document.querySelector(`[data-lista]`);e&&(e.dataset.js=``);var t=()=>{e.dataset.zmiany=``};e?.addEventListener(`input`,t),e?.addEventListener(`click`,e=>{let n=e.target.closest(`[data-ruch]`),r=n?.closest(`li`);n&&r&&(n.dataset.ruch===`1`?r.nextElementSibling?.after(r):r.previousElementSibling?.before(r),n.focus(),t())});
